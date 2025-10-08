@@ -1,0 +1,4 @@
+username : sowndarya
+password  : dbPASS
+
+mongodb+srv://sowndarya:dbPASS@cluster0.wuzkg8f.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
